@@ -6,7 +6,7 @@ from multiprocessing.shared_memory import SharedMemory
 from transformers import AutoConfig
 
 from lumen.config import Config
-from lumen.engine.sequence import Sequence
+from lumen.core.sequence import Sequence
 from lumen.models.qwen3 import Qwen3ForCausalLM
 from lumen.layers.sampler import Sampler
 from lumen.utils.context import set_context, get_context, reset_context

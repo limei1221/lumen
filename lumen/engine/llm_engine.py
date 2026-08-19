@@ -7,8 +7,8 @@ import torch.multiprocessing as mp
 
 from lumen.config import Config
 from lumen.sampling_params import SamplingParams
-from lumen.engine.sequence import Sequence
-from lumen.engine.scheduler import Scheduler
+from lumen.core.sequence import Sequence
+from lumen.core.scheduler import Scheduler
 from lumen.engine.model_runner import ModelRunner
 
 

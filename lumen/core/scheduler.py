@@ -1,13 +1,16 @@
 from collections import deque
+from typing import TYPE_CHECKING
 
-from lumen.config import Config
-from lumen.engine.sequence import Sequence, SequenceStatus
-from lumen.engine.block_manager import BlockManager
+from lumen.core.sequence import Sequence, SequenceStatus
+from lumen.core.block_manager import BlockManager
+
+if TYPE_CHECKING:    # lumen.config pulls in transformers; the core must not
+    from lumen.config import Config
 
 
 class Scheduler:
 
-    def __init__(self, config: Config):
+    def __init__(self, config: "Config"):
         self.max_num_seqs = config.max_num_seqs
         self.max_num_batched_tokens = config.max_num_batched_tokens
         self.eos = config.eos
