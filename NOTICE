@@ -1,0 +1,17 @@
+Lumen is derived from nano-vLLM by Xingkai Yu, released under the MIT License:
+
+    https://github.com/GeeeekExplorer/nano-vllm
+
+The original copyright notice is retained in LICENSE. Lumen forked from
+nano-vLLM at commit bb823b3 and has since diverged; it is not maintained by
+or affiliated with the nano-vLLM project.
+
+Substantially rewritten or newly added in Lumen:
+  - speculative decoding: propose / verify / rollback / reconcile
+  - the parallel draft KV pool in the block manager
+  - verify-mode attention and the verify CUDA graph
+  - the GPU-free scheduling core and its test suite
+
+Carried over from nano-vLLM with little or no change:
+  - the Qwen3 model definition and transformer layers (lumen/models, lumen/layers)
+  - tensor-parallel linear layers and the weight loader
